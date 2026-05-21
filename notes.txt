@@ -1,0 +1,9 @@
+GET – Retrieve data, no side effects
+POST – Create a new resource
+PUT – Replace/update a resource entirely
+PATCH – Partially update a resource
+DELETE – Remove a resource
+HEAD – Same as GET but returns headers only, no body
+OPTIONS – Returns what methods are allowed on a resource
+TRACE – Echoes the request back (used for debugging)
+CONNECT – Establishes a tunnel (used for HTTPS via proxy)
